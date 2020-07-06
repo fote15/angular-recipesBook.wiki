@@ -5,15 +5,15 @@ https://ng-book-89abe.web.app
 
 What was used:
  Angular: <br>
- Services,
- Interceptors,
- HTTPClient,
- rxjs (Subject,BehaviorSubject,tap, map, subscriptions etc)
- Directives,
- Routing,
- Modules,
- Pipes
+ Services, <br>
+ Interceptors, <br>
+ HTTPClient, <br>
+ rxjs (Subject,BehaviorSubject,tap, map, subscriptions etc) <br>
+ Directives, <br>
+ Routing, <br>
+ Modules, <br>
+ Pipes <br>
 
-other:
-bootstrap 4,
+other:<br>
+bootstrap 4, <br>
 localStorage(Vanilla)
